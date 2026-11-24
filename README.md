@@ -11,7 +11,8 @@ The Resbrotherx company website. TypeScript, React and Vite, built on the res-ai
 | `npm run preview` | Serve `dist/` the way the production server does |
 | `npm run lint` | ESLint |
 | `npm run images` | Rebuild the WebP images from `media-src/` |
-| `npm run brand` | Redraw the logo, favicons and social card |
+| `npm run brand` | Redraw the logo, wordmark and social card |
+| `npm run favicon` | Rebuild the favicons and app icons from `media-src/brand/favicon-source.jpg` |
 
 ## Where to change things
 

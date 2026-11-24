@@ -1,7 +1,5 @@
 // Draws the brand files from the mark in src/brand/mark.ts:
 //   icons/logo.svg              the mark (also the browser-tab icon)
-//   icons/logo-512.png          the mark on white (search engines, Organization logo)
-//   icons/icon-192.png, apple-touch-icon.png, favicon.ico
 //   icons/resbrotherx-logo.svg / -white.svg, and 1200px PNGs of both (wordmark for press)
 //   og/default.jpg              the default social card
 //
@@ -23,29 +21,8 @@ const svgPng = (svg: string, w: number, h = w) => sharp(Buffer.from(svg), { dens
 /* ---------------------------------------------------------------- mark */
 
 await writeFile(join(PUBLIC, 'icons', 'logo.svg'), markSvg({ size: 100, prefix: 'm' }))
-await writeFile(join(PUBLIC, 'icons', 'logo-512.png'), await svgPng(markSvg({ size: 512, background: '#ffffff', padding: 14 }), 512))
-await writeFile(join(PUBLIC, 'icons', 'icon-192.png'), await svgPng(markSvg({ size: 192, background: '#ffffff', padding: 16 }), 192))
-await writeFile(join(PUBLIC, 'icons', 'apple-touch-icon.png'), await svgPng(markSvg({ size: 180, background: '#ffffff', padding: 16 }), 180))
-
-// Raster favicons share the existing brand mark and stay at stable crawlable URLs.
-const sizes = [48, 96]
-const frames = await Promise.all(sizes.map((size) => svgPng(markSvg({ size, background: '#ffffff', padding: size / 12 }), size)))
-const ico = Buffer.alloc(6 + 16 * frames.length)
-ico.writeUInt16LE(1, 2)
-ico.writeUInt16LE(frames.length, 4)
-let offset = ico.length
-frames.forEach((frame, i) => {
-  const entry = 6 + 16 * i
-  ico.writeUInt8(sizes[i], entry)
-  ico.writeUInt8(sizes[i], entry + 1)
-  ico.writeUInt16LE(1, entry + 4)
-  ico.writeUInt16LE(32, entry + 6)
-  ico.writeUInt32LE(frame.length, entry + 8)
-  ico.writeUInt32LE(offset, entry + 12)
-  offset += frame.length
-})
-await writeFile(join(PUBLIC, 'favicon.ico'), Buffer.concat([ico, ...frames]))
-await writeFile(join(PUBLIC, 'favicon.png'), await svgPng(markSvg({ size: 192, background: '#ffffff', padding: 16 }), 192))
+// favicon.ico, favicon.png, icon-192, apple-touch-icon and logo-512 come from the
+// official logo artwork instead: see scripts/make-favicon.ts (npm run favicon).
 
 /* ------------------------------------------------------------ wordmark */
 
@@ -160,4 +137,4 @@ const card = `<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" 
   <text x="80" y="556" ${FONT} font-size="24" fill="#16E4F4" letter-spacing="3">WWW.RESBROTHERX.COM</text>
 </svg>`
 await sharp(Buffer.from(card)).jpeg({ quality: 86, mozjpeg: true }).toFile(join(PUBLIC, 'og', 'default.jpg'))
-console.log('brand: logo.svg, logo-512.png, icon-192.png, apple-touch-icon.png, favicon.ico, resbrotherx-logo(-white).svg/.png, og/default.jpg')
+console.log('brand: logo.svg, resbrotherx-logo(-white).svg/.png, og/default.jpg')

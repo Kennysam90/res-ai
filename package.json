@@ -11,7 +11,8 @@
     "preview": "node scripts/serve.ts",
     "lint": "eslint .",
     "images": "node scripts/make-images.ts",
-    "brand": "node scripts/make-brand.ts"
+    "brand": "node scripts/make-brand.ts",
+    "favicon": "node scripts/make-favicon.ts"
   },
   "dependencies": {
     "@fontsource/dm-sans": "^5.2.5",
