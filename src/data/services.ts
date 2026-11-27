@@ -244,7 +244,7 @@ export const SERVICES: Service[] = [
     ],
     body: [
       { h2: 'The parts every SaaS needs' },
-      { p: 'A software-as-a-service product is more than its main feature. It needs accounts, plans, payments, limits, a dashboard and support. We have built these for our own products: [Apsuni](/products/apsuni) sells one-time plans with wallets and credits, and [Brainbox](/products/brainbox) is designed with per-tenant limits and audit logs.' },
+      { p: 'A software-as-a-service product is more than its main feature. It needs accounts, plans, payments, limits, a dashboard and support. We have built these for our own products: [Apsuni](/products/apsuni) sells monthly plans paid in credits, and [Brainbox](/products/brainbox) is designed with per-tenant limits and audit logs.' },
       { h2: 'What we build' },
       { ul: [
         '**Accounts and access.** Sign-up, sign-in, password reset and roles.',

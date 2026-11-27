@@ -70,13 +70,14 @@ const ALL_PRODUCTS: Product[] = [
         'APIs with documentation for the product behind your site or app.',
       ] },
       { h2: 'Plans' },
-      { p: `Apsuni sells one-time plans priced in Nigerian naira. The figures below were published on apsuni.com in ${PRICES_AS_OF}; check [apsuni.com](https://apsuni.com) for current plans.` },
+      { p: `Apsuni sells monthly plans priced in Nigerian naira. Each paid plan lasts one month and does not renew automatically; when it ends, the account moves to Free and keeps its credits. The figures below were published on apsuni.com in ${PRICES_AS_OF}; check [apsuni.com](https://apsuni.com) for current plans.` },
       { table: {
         head: ['Plan', 'Price', 'Includes'],
         rows: [
-          ['Starter', '₦30,000 one-time', 'AI business guidance (Insights), template search and chat, a personal wallet with sign-up credit'],
-          ['Premium', '₦50,000 one-time', 'Everything in Starter, plus Figma to Code and Code to Figma, Image to Code, a brands and logos generator, and a choice of AI engine'],
-          ['Golden', '₦80,000 one-time', 'Everything in Premium, plus shared project spaces, approval roles, release paths and team delivery visibility'],
+          ['Free', '₦0', 'Free credits at sign-up for Apsuni AI chat, Insights (business ideas and guidance) and design search and ordering'],
+          ['Starter', '₦30,000 a month', '3,300 credits every month for AI chat, logos and changes to your app; unused credits stay yours'],
+          ['Premium', '₦50,000 a month', '6,000 credits every month, the smarter AI, Figma to Code and Code to Figma, Image to Code and a brands and logos generator'],
+          ['Golden', '₦80,000 a month', '10,400 credits every month, priority builds, team credits and shared projects, approval roles and release paths'],
         ],
       } },
       { h2: 'Why Resbrotherx built it' },

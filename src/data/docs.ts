@@ -39,13 +39,14 @@ const ALL_DOCS: Doc[] = [
         '**Record.** Apsuni keeps a record of what shipped and what to improve next.',
       ] },
       { h2: 'What each plan includes' },
-      { p: `Plans are one-time payments in Nigerian naira. Figures as published in ${PRICES_AS_OF}; see [apsuni.com](https://apsuni.com) for current plans.` },
+      { p: `Plans are monthly and priced in Nigerian naira. Each paid plan lasts one month and does not renew automatically; when it ends, the account moves to Free and keeps its credits. Figures as published in ${PRICES_AS_OF}; see [apsuni.com](https://apsuni.com) for current plans.` },
       { table: {
         head: ['Plan', 'Price', 'What you get'],
         rows: [
-          ['Starter', '₦30,000', 'AI business guidance (Insights), template search and chat, a personal wallet with sign-up credit'],
-          ['Premium', '₦50,000', 'Everything in Starter, plus Figma to Code and Code to Figma, Image to Code, a brands and logos generator, and a choice of AI engine'],
-          ['Golden', '₦80,000', 'Everything in Premium, plus shared project spaces, approval roles, release paths and team delivery visibility'],
+          ['Free', '₦0', 'Free credits at sign-up for Apsuni AI chat, Insights (business ideas and guidance) and design search and ordering'],
+          ['Starter', '₦30,000 a month', '3,300 credits every month for AI chat, logos and changes to your app; unused credits stay yours'],
+          ['Premium', '₦50,000 a month', '6,000 credits every month, the smarter AI, Figma to Code and Code to Figma, Image to Code and a brands and logos generator'],
+          ['Golden', '₦80,000 a month', '10,400 credits every month, priority builds, team credits and shared projects, approval roles and release paths'],
         ],
       } },
       { h2: 'Figma to code' },
