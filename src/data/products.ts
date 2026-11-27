@@ -118,7 +118,8 @@ const ALL_PRODUCTS: Product[] = [
       ['What it is', 'A shopping platform for made-to-measure African fashion'],
       ['Website', '[adorė.com](https://xn--ador-yva.com)'],
       ['Also written', 'Adore (for people who cannot type the ė)'],
-      ['For', 'Shoppers in Nigeria and the United Kingdom, and fashion businesses selling through a plaza'],
+      // TEMP-NG (2026-11-27): was 'Shoppers in Nigeria and the United Kingdom, ...' - revert this commit to restore.
+      ['For', 'Shoppers across Nigeria, and fashion businesses selling through a plaza'],
       ['AI features', 'Photo and video try-on, the Adorė AI assistant, multi-angle and 3D views'],
       ['Built by', 'Resbrotherx'],
       ['Founder', '[Patrick Francis Ugochukwu](/founder)'],
