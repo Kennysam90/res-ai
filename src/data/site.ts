@@ -34,7 +34,9 @@ export const SITE = {
     dateText: 'November 2026',
     natureOfBusiness: 'Computer programming, consultancy and related activities',
   },
+  // Principal place of business, exactly as on the CAC certificate (BN 10011198).
   location: {
+    street: '647 Okpara Avenue, 16 Abakaliki Crescent, GRA (Garden Avenue area)',
     city: 'Enugu',
     region: 'Enugu State',
     country: 'Nigeria',
@@ -136,5 +138,8 @@ export const NAV = {
     { label: 'Image credits', to: '/credits' },
   ],
 }
+
+/** The registered business address on one line, as shown to customers. */
+export const ADDRESS = `${SITE.location.street}, ${SITE.location.city}, ${SITE.location.region}, ${SITE.location.country}`
 
 export const abs = (path = '/') => SITE.url + (path === '/' ? '/' : path)

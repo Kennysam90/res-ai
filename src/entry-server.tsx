@@ -24,7 +24,7 @@ export function render(url: string): { html: string; head: string } {
 
 // Content the build script needs for the sitemap, feeds and llms.txt.
 export { allPages } from './routes'
-export { SITE, FOUNDER, SOCIAL, PRODUCT_CHANNELS, abs } from './data/site'
+export { SITE, FOUNDER, SOCIAL, PRODUCT_CHANNELS, ADDRESS, abs } from './data/site'
 export { PRODUCTS } from './data/products'
 export { SERVICES } from './data/services'
 export { LABS } from './data/labs'

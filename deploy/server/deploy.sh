@@ -3,7 +3,7 @@
 # it only touches /srv/resbrotherx and the resbrotherx Nginx files.
 #   bash deploy/server/deploy.sh
 set -euo pipefail
-HOST=${RESBROTHERX_HOST:-root@72.62.51.223}
+HOST=${RESBROTHERX_HOST:-root@77.216.183.249}
 ROOT=$(cd "$(dirname "$0")/../.." && pwd)
 HERE="$ROOT/deploy/server"
 

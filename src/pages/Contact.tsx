@@ -177,6 +177,8 @@ export function ContactSection({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
                 <p>
                   {SITE.legalName}
                   <br />
+                  {SITE.location.street}
+                  <br />
                   {SITE.location.city}, {SITE.location.region}
                   <br />
                   {SITE.location.country}

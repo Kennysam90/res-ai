@@ -1,7 +1,7 @@
 import Page, { PageHero } from '../components/Layout'
 import { A, Blocks, Cta } from '../components/ui'
 import IMAGES_JSON from '../data/images.json'
-import { SITE, NAV } from '../data/site'
+import { SITE, NAV, ADDRESS } from '../data/site'
 import { PRODUCTS } from '../data/products'
 import { SERVICES } from '../data/services'
 import { LABS } from '../data/labs'
@@ -47,7 +47,7 @@ export const Privacy = () => (
         'We do not sell personal data.',
       ] },
       { h2: 'Who we are' },
-      { p: `This website, www.resbrotherx.com, is run by ${SITE.legalName} ("Resbrotherx", "we"), a business registered in Nigeria and based in ${SITE.location.city}, ${SITE.location.region}. You can reach us at [${SITE.email}](mailto:${SITE.email}).` },
+      { p: `This website, www.resbrotherx.com, is run by ${SITE.legalName} ("Resbrotherx", "we"), a business registered in Nigeria at ${ADDRESS}. You can reach us at [${SITE.email}](mailto:${SITE.email}) or on ${SITE.phone}.` },
       { h2: 'What this website stores on your device' },
       { p: 'One thing: your choice of interface sound (on or off) is saved in your browser\'s local storage so that it is remembered on your next visit. It is not sent to us and it does not identify you. You can clear it at any time by clearing the site data in your browser.' },
       { h2: 'What we receive when you contact us' },
@@ -136,7 +136,7 @@ export const Refunds = () => (
     description="How payments to Resbrotherx Technologies work: what we charge for, prices in Nigerian naira, secure card payments, and how to request a refund."
     body={[
       { h2: 'Who you are paying' },
-      { p: `Payments are made to ${SITE.legalName}, a business name registered with the ${SITE.registration.body} and based in ${SITE.location.city}, ${SITE.location.region}, ${SITE.location.country}. The name RESBROTHERX may appear on your bank or card statement.` },
+      { p: `Payments are made to ${SITE.legalName}, a business name registered with the ${SITE.registration.body}, at ${ADDRESS}. The name RESBROTHERX may appear on your bank or card statement.` },
       { h2: 'What we charge for' },
       { ul: [
         '**Software and design projects.** Websites, web apps, mobile apps, SaaS platforms, AI features, 3D and animation work and robotics prototypes, as described on our [services](/services) pages. Every project is priced in a written quote before you pay anything.',

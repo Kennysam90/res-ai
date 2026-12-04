@@ -3,7 +3,7 @@ import { BARS, GRADIENTS, HOOK, HOOK_TURN, MARK_VIEWBOX, type GradientName } fro
 import { useLocation } from 'react-router-dom'
 import { A, Icon, Img } from './ui'
 import { Seo } from '../seo/head'
-import { SITE, FOUNDER, SOCIAL, NAV } from '../data/site'
+import { SITE, FOUNDER, SOCIAL, NAV, ADDRESS } from '../data/site'
 import { PRODUCTS } from '../data/products'
 import { SERVICES } from '../data/services'
 import { play, setSound, soundOn, subscribeSound } from '../lib/sound'
@@ -442,8 +442,8 @@ function Footer() {
                 <p><A href={SITE.phoneHref}>{SITE.phone}</A></p>
               </div>
               <div className="footer-contact-info-item">
-                <h4>Based in</h4>
-                <p>{SITE.location.city}, {SITE.location.region}, {SITE.location.country}</p>
+                <h4>Address</h4>
+                <p>{ADDRESS}</p>
               </div>
             </div>
           </div>

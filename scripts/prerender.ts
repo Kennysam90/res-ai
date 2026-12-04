@@ -10,7 +10,7 @@ import type * as Server from '../src/entry-server.tsx'
 const ROOT = join(import.meta.dirname, '..')
 const DIST = join(ROOT, 'dist')
 const server = (await import(pathToFileURL(join(ROOT, 'dist-server', 'entry-server.js')).href)) as typeof Server
-const { SITE, FOUNDER, SOCIAL, PRODUCT_CHANNELS, PRODUCTS, SERVICES, LABS, PROJECTS, POSTS, DOCS, FAQS, TEAMS } = server
+const { SITE, FOUNDER, SOCIAL, PRODUCT_CHANNELS, ADDRESS, PRODUCTS, SERVICES, LABS, PROJECTS, POSTS, DOCS, FAQS, TEAMS } = server
 const { abs, toMarkdown, toHtml, plainText } = server
 
 const BUILD_DATE = new Date().toISOString().slice(0, 10)
@@ -107,7 +107,7 @@ ${SITE.name} (also written ${SITE.altNames[0]}; registered business name ${SITE.
 - [Teams](${abs('/team')}): ${TEAMS.map((t) => t.name).join(', ')}
 - [Press & media kit](${abs('/press')}): verified facts, names and spelling, logos
 - [FAQ](${abs('/faq')}): short answers about the company, its founder and its products
-- [Contact](${abs('/contact')}): ${SITE.email}
+- [Contact](${abs('/contact')}): ${SITE.email}, ${SITE.phone}, ${ADDRESS}
 
 ## Products
 

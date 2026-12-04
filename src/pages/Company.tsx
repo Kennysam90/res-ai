@@ -1,7 +1,7 @@
 import Page, { PageHero, Logo } from '../components/Layout'
 import { A, Icon, Img, Blocks, SectionHeader, Cta, CardGrid, FaqList, delay } from '../components/ui'
 import { Wireframe } from '../components/Canvas3D'
-import { SITE, FOUNDER, SOCIAL } from '../data/site'
+import { SITE, FOUNDER, SOCIAL, ADDRESS } from '../data/site'
 import { PRODUCTS } from '../data/products'
 import { LABS } from '../data/labs'
 import { PROJECTS, MORE_ON_GITHUB } from '../data/projects'
@@ -21,7 +21,9 @@ const ABOUT_FACTS: [string, string][] = [
   ['Founder and CEO', `[${FOUNDER.name}](/founder)`],
   ['Building since', String(SITE.foundedYear)],
   ['Registered', `${SITE.registration.dateText}, ${SITE.registration.body}`],
-  ['Based in', `${SITE.location.city}, ${SITE.location.region}, ${SITE.location.country}`],
+  ['Business address', ADDRESS],
+  ['Email', `[${SITE.email}](mailto:${SITE.email})`],
+  ['Phone', SITE.phone],
   ['Fields', 'Artificial intelligence, robotics, 3D animation, software'],
   ['Products', '[Apsuni](/products/apsuni), [Adorė](/products/adore), [Brainbox](/products/brainbox) (in development)'],
   ['Website', '[www.resbrotherx.com](https://www.resbrotherx.com/)'],
