@@ -191,7 +191,7 @@ export const Refunds = () => (
       { ul: [
         '**Software and design projects.** Websites, web apps, mobile apps, SaaS platforms, AI features, 3D and animation work and robotics prototypes, as described on our [services](/services) pages. Every project is priced in a written quote before you pay anything.',
         '**Plans on our products.** Plans for [Apsuni](/products/apsuni) and our other products are listed with their prices on each product\'s own pricing page. You see the price, in naira, before you pay.',
-        '**Credits.** Credits (credit tokens) are bought from Resbrotherx and spent inside our own apps, [Apsuni](/products/apsuni) and [Adorė](/products/adore). The price in naira is shown before you pay, and the credits are added to your account as soon as the payment is confirmed. Credits can only be used in our apps and have no cash value elsewhere.',
+        '**Credits.** Credits (credit tokens) are bought from Resbrotherx and spent inside our own apps: in [Apsuni](/products/apsuni) for its AI tools and builds, and in [Adorė](/products/adore) for its AI features such as virtual try-on and fit. The price in naira is shown before you pay, and the credits are added to your account as soon as the payment is confirmed. Credits can only be used in our apps and have no cash value elsewhere.',
       ] },
       { h2: 'How payment works' },
       { ul: [
@@ -235,7 +235,7 @@ export const PaymentSecurity = () => (
       { h2: 'Our statement' },
       { p: `${SITE.legalName} (${SITE.registration.number}) does **not** capture, process, store or transmit cardholder data. Card numbers, expiry dates, CVV/CVC codes and card PINs are never entered on, sent to, or kept on any Resbrotherx website, server, database or log. All card transactions are routed through the hosted checkouts of our payment providers, **Flutterwave** and **Paystack**, both PCI-DSS Level 1 certified service providers.` },
       { h2: 'One checkout for all our products' },
-      { p: 'Resbrotherx Technologies is the parent company of [Apsuni](/products/apsuni) and [Adorė](/products/adore). Instead of connecting a payment provider separately inside every app we build, all payments go through one internal Resbrotherx checkout (payment.resbrotherx.com). Customers buy credits (credit tokens) or plans from us there, and spend them inside our apps. This checkout is used only for Resbrotherx\'s own products.' },
+      { p: 'Resbrotherx Technologies is the parent company of [Apsuni](/products/apsuni) and [Adorė](/products/adore). Instead of connecting a payment provider separately inside every app we build, payments for our apps go through one internal Resbrotherx checkout (payment.resbrotherx.com). Customers buy credits (credit tokens) or plans from us there and spend them inside our apps - in Apsuni for its AI tools and builds, and in Adorė for AI features such as virtual try-on and fit. This checkout is used only for Resbrotherx\'s own products.' },
       { ul: [
         '**One secure integration** - card payments are connected to Flutterwave and Paystack in one place, reviewed and maintained once, instead of in every app.',
         '**One record of every payment** - each payment shows which product and which customer it came from, so we can reconcile, report and keep accurate tax and accounting records.',
