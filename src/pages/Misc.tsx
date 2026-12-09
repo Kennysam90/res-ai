@@ -12,7 +12,7 @@ import { breadcrumbs, webPage } from '../seo/schema'
 import type { Block, ImageMeta, LinkItem } from '../types'
 
 const IMAGES = IMAGES_JSON as Record<string, ImageMeta>
-const UPDATED = '16 November 2026'
+const UPDATED = '9 December 2026'
 
 /* ------------------------------------------------------------ Legal pages */
 
@@ -37,30 +37,73 @@ export const Privacy = () => (
     path="/privacy"
     title="Privacy Policy"
     kicker="Legal"
-    intro="What this website collects, and what it does not."
-    description="The resbrotherx.com privacy policy: this website sets no tracking cookies, runs no advertising trackers and only receives the details you choose to email to us."
+    intro="How Resbrotherx collects, uses and protects personal data, under the Nigeria Data Protection Act 2023."
+    description="The Resbrotherx privacy policy: what personal data we collect, why, our lawful basis, how long we keep it, your rights under the Nigeria Data Protection Act 2023 (NDPA) and how to complain to the NDPC."
     body={[
       { h2: 'The short version' },
       { ul: [
         'This website sets no cookies and runs no advertising or analytics trackers.',
-        'We only receive personal details that you choose to send us by email.',
+        'We collect only what we need: what you send us, and what is needed to take a payment and serve you.',
+        'We never see, receive or store your full card number, CVV or PIN. Card payments happen on our payment providers\' PCI-DSS Level 1 checkout - see [payment security](/payment-security).',
         'We do not sell personal data.',
+        'You have rights under the Nigeria Data Protection Act 2023, and you can complain to the Nigeria Data Protection Commission.',
       ] },
-      { h2: 'Who we are' },
-      { p: `This website, www.resbrotherx.com, is run by ${SITE.legalName} ("Resbrotherx", "we"), a business registered in Nigeria at ${ADDRESS}. You can reach us at [${SITE.email}](mailto:${SITE.email}) or on ${SITE.phone}.` },
+      { h2: 'Who we are (the data controller)' },
+      { p: `The data controller is ${SITE.legalName} ("Resbrotherx", "we"), a business name registered with the ${SITE.registration.body} under number ${SITE.registration.number}, at ${ADDRESS}. This policy covers www.resbrotherx.com and payments made to Resbrotherx. Our products, [Apsuni](https://apsuni.com) and [Adorė](https://xn--ador-yva.com), are run by us too and also have their own privacy policies.` },
+      { p: `Data protection contact: [${SITE.email}](mailto:${SITE.email}) (subject line "Data protection"), ${SITE.phone}, or by post to the address above.` },
+      { h2: 'The law we follow' },
+      { p: 'We process personal data in line with the **Nigeria Data Protection Act 2023 (NDPA)**, the **Nigeria Data Protection Regulation 2019 (NDPR)** where it still applies, and the guidance and directives of the **Nigeria Data Protection Commission (NDPC)**. Where we serve people in other countries, we also respect the data protection law that protects them.' },
+      { h2: 'What we collect, why, and our lawful basis' },
+      { table: {
+        head: ['Data', 'Why we use it', 'Lawful basis (NDPA s.25)'],
+        rows: [
+          ['Name, email, phone and what you write when you contact us', 'To reply to you, prepare a quote and deliver a project', 'Steps before a contract, and the contract'],
+          ['Name, email, amount, payment reference, payment method, card brand and last 4 digits, bank name', 'To take and confirm your payment, send your receipt, handle refunds and prevent fraud', 'Contract, and legal obligation (tax and accounting records)'],
+          ['Email address for updates', 'To send our newsletter or product updates you asked for', 'Consent - you can withdraw it at any time'],
+          ['Technical logs (IP address, page, time, browser)', 'To run the site and keep it secure', 'Legitimate interest in a working, secure service'],
+        ],
+      } },
+      { p: 'We never receive or store your full card number, card expiry date, CVV/CVC, card PIN or online-banking password. Those are entered only on the payment provider\'s secure checkout.' },
       { h2: 'What this website stores on your device' },
-      { p: 'One thing: your choice of interface sound (on or off) is saved in your browser\'s local storage so that it is remembered on your next visit. It is not sent to us and it does not identify you. You can clear it at any time by clearing the site data in your browser.' },
-      { h2: 'What we receive when you contact us' },
-      { p: 'The contact and subscribe forms do not send anything to our servers. They open your own email app with a message you can read and edit before sending. If you send it, we receive what any email contains: your email address, your name if you gave it, and what you wrote. We use it to reply to you and, if you asked to subscribe, to send you updates.' },
-      { h2: 'Server logs' },
-      { p: 'Like every website, ours is delivered by servers that record technical details of each request: IP address, the page requested, the time, and the browser\'s user-agent string. Our site is served through Cloudflare, which processes the same details to deliver pages and protect against abuse. We use these logs to keep the site running and secure, and we do not use them to build profiles of visitors.' },
-      { h2: 'Links to other sites' },
-      { p: 'This site links to our products ([Apsuni](https://apsuni.com) and [Adorė](https://xn--ador-yva.com)) and to services such as YouTube, Instagram and GitHub. Each has its own privacy policy, which applies once you are there.' },
-      { h2: 'Your choices' },
+      { p: 'One thing: your choice of interface sound (on or off) is saved in your browser\'s local storage so that it is remembered on your next visit. It is not sent to us and it does not identify you. See the [cookie policy](/cookies).' },
+      { h2: 'Contact and subscribe forms' },
+      { p: 'The contact and subscribe forms on this site do not send anything to our servers. They open your own email app with a message you can read and edit before sending. If you send it, we receive your email address, your name if you gave it, and what you wrote.' },
+      { h2: 'Who we share it with' },
+      { p: 'We share personal data only with service providers who need it to do work for us, under contracts that require them to protect it, or where the law requires us to:' },
       { ul: [
-        'To stop receiving updates, reply to any message we sent and ask to be removed.',
-        `To see, correct or delete what we hold about you, write to [${SITE.email}](mailto:${SITE.email}).`,
+        '**Payment providers** - Flutterwave and Paystack (licensed payment service providers, PCI-DSS Level 1 certified) to process payments, and your bank or card issuer through them.',
+        '**Hosting and delivery** - our servers and Cloudflare, which delivers this website and protects it from attacks.',
+        '**Email** - our email provider, to send and receive messages.',
+        '**Authorities** - regulators, law enforcement or courts, when Nigerian law requires it.',
       ] },
+      { h2: 'Transfers outside Nigeria' },
+      { p: 'Some of our providers (for example Cloudflare and our email and hosting providers) may process data on servers outside Nigeria. When personal data leaves Nigeria we rely on the transfer grounds in sections 41 to 43 of the NDPA: an adequate level of protection in the receiving country, binding contractual safeguards with the provider, or, where needed, your consent or the need to perform our contract with you.' },
+      { h2: 'How long we keep it' },
+      { ul: [
+        'Messages and project files: for as long as we are working with you, then up to 3 years so we can support you, unless you ask us to delete them sooner.',
+        'Payment and invoice records: for the period Nigerian tax and accounting law requires (currently 6 years).',
+        'Newsletter subscriptions: until you unsubscribe.',
+        'Server logs: up to 90 days, unless needed to investigate an attack.',
+      ] },
+      { h2: 'How we protect it' },
+      { p: 'Data in transit is encrypted with HTTPS (TLS). Access to customer and payment records is limited to authorised staff who need it. Payment results are confirmed server-to-server with the provider and signed webhooks. If a personal data breach is likely to put your rights at risk, we will notify the NDPC within 72 hours and tell you without undue delay, as the NDPA requires.' },
+      { h2: 'Your rights under the NDPA' },
+      { p: 'You have the right to:' },
+      { ul: [
+        'be told how your data is used (this policy);',
+        'get a copy of the personal data we hold about you;',
+        'have inaccurate data corrected;',
+        'have your data deleted, where we no longer need to keep it;',
+        'restrict or object to how we use it, including for direct marketing;',
+        'receive your data in a common, machine-readable format (data portability);',
+        'withdraw consent at any time, without affecting what was done before;',
+        'not be subject to a decision based only on automated processing that significantly affects you.',
+      ] },
+      { p: `To use any of these rights, write to [${SITE.email}](mailto:${SITE.email}). We may ask you to confirm who you are. We reply within 30 days, free of charge.` },
+      { h2: 'Complaints' },
+      { p: 'If you are unhappy with how we handle your data, please tell us first so we can put it right. You can also complain to the **Nigeria Data Protection Commission (NDPC)** at [ndpc.gov.ng](https://ndpc.gov.ng).' },
+      { h2: 'Children' },
+      { p: 'Our services are for adults and businesses. We do not knowingly collect personal data from anyone under 18 without the consent of a parent or guardian.' },
       { h2: 'Changes' },
       { p: 'If this policy changes, the new version will be published on this page with a new date.' },
     ]}
@@ -89,12 +132,19 @@ export const Terms = () => (
       { p: 'Some photographs on this site come from Wikimedia Commons and remain under their own licences. Each is credited on the [image credits](/credits) page. Other brand and product names mentioned on this site, such as Arduino, Raspberry Pi and Blender, belong to their owners and are used only to describe the tools we work with.' },
       { h2: 'Accuracy' },
       { p: 'We work to keep this site accurate and up to date. Prices and plan details for our products are a snapshot, and each product\'s own site is the source of truth. Articles and guides are general information, not professional advice for your particular situation.' },
+      { h2: 'Who we are' },
+      { p: `${SITE.legalName} is a business name registered in Nigeria with the ${SITE.registration.body}, number ${SITE.registration.number}, at ${ADDRESS}. Email [${SITE.email}](mailto:${SITE.email}), phone ${SITE.phone}.` },
       { h2: 'Paying Resbrotherx' },
-      { p: `Payments to ${SITE.legalName} are made in Nigerian naira through a licensed payment provider. Card details are entered on the provider's secure page and never reach us. How to pay, what we charge for and how refunds work are set out in our [payments and refund policy](/refunds).` },
+      { p: `Payments to ${SITE.legalName} are made in Nigerian naira through licensed payment providers, Flutterwave and Paystack. Card details are entered only on the provider's PCI-DSS Level 1 hosted checkout and never reach our systems - see [payment security](/payment-security). How to pay, what we charge for and how refunds work are set out in our [payments and refund policy](/refunds).` },
+      { h2: 'Your personal data' },
+      { p: 'We handle personal data in line with the Nigeria Data Protection Act 2023 and the NDPR. Our [privacy policy](/privacy) explains what we collect and your rights.' },
       { h2: 'Liability' },
       { p: 'This website is provided as it is. To the extent the law allows, Resbrotherx is not liable for loss arising from your use of the site or from relying on its content.' },
-      { h2: 'Governing law' },
-      { p: 'These terms are governed by the laws of the Federal Republic of Nigeria.' },
+      { h2: 'Governing law and jurisdiction' },
+      { p: 'These terms, and any dispute about them or about this website, are governed by the laws of the Federal Republic of Nigeria. The courts of Enugu State, Nigeria, have jurisdiction, without taking away any right you have to bring a claim where you live.' },
+      { p: 'Nothing in these terms limits the rights you have as a consumer under the Federal Competition and Consumer Protection Act 2018 or the Nigeria Data Protection Act 2023.' },
+      { h2: 'Complaints and disputes' },
+      { p: `Please write to [${SITE.email}](mailto:${SITE.email}) first - we reply within 3 working days and try to settle every complaint directly. If we cannot agree, either side may refer the dispute to mediation in Enugu before going to court. You may also contact the Federal Competition and Consumer Protection Commission (FCCPC).` },
       { h2: 'Contact' },
       { p: `Questions about these terms can be sent to [${SITE.email}](mailto:${SITE.email}).` },
     ]}
@@ -145,7 +195,7 @@ export const Refunds = () => (
       { h2: 'How payment works' },
       { ul: [
         'Prices are in Nigerian naira (₦) unless a quote says otherwise.',
-        'You can pay by card, bank transfer or USSD through our payment provider. Card details are entered on the provider\'s secure page and never reach our servers.',
+        'You can pay by card, bank transfer or USSD through our payment providers, Flutterwave and Paystack. Card details are entered only on the provider\'s PCI-DSS Level 1 hosted checkout and never reach our servers - see [payment security](/payment-security).',
         'For projects, we usually ask for a deposit before work starts and the balance at agreed milestones. The quote sets out the amounts and dates.',
         'You receive a receipt by email for every successful payment.',
       ] },
@@ -163,8 +213,56 @@ export const Refunds = () => (
         'Include your name, the email used to pay, the amount, the date and the payment reference from your receipt.',
         'We reply within 3 working days. An approved refund goes back to the card or account you paid with, normally within 5 to 10 working days, depending on your bank.',
       ] },
-      { h2: 'Disputes' },
-      { p: 'Please contact us before raising a dispute with your bank, so we can resolve the problem quickly. These terms are governed by the laws of the Federal Republic of Nigeria.' },
+      { h2: 'Disputes and chargebacks' },
+      { p: 'Please contact us before raising a dispute with your bank, so we can resolve the problem quickly. If you do raise one, we respond to it through our payment provider with the records of the payment and the work delivered.' },
+      { h2: 'Jurisdiction and your consumer rights' },
+      { p: `This policy is governed by the laws of the Federal Republic of Nigeria, and the courts of Enugu State, Nigeria, have jurisdiction. It does not take away any right you have under the Federal Competition and Consumer Protection Act 2018; if you are not satisfied with how we handle a complaint you can contact the Federal Competition and Consumer Protection Commission (FCCPC). Personal data in payment and refund records is handled under the Nigeria Data Protection Act 2023, as set out in our [privacy policy](/privacy).` },
+      { p: `Merchant: ${SITE.legalName}, ${SITE.registration.number}, ${ADDRESS}. ${SITE.phone}, [${SITE.email}](mailto:${SITE.email}).` },
+    ]}
+  />
+)
+
+export const PaymentSecurity = () => (
+  <Legal
+    path="/payment-security"
+    title="Payment Security & PCI-DSS"
+    kicker="Legal"
+    intro="Resbrotherx never captures, stores or transmits card details. Every card payment is made on a PCI-DSS Level 1 certified hosted checkout."
+    description="How Resbrotherx takes payments: card details are entered only on the PCI-DSS Level 1 hosted checkouts of Flutterwave and Paystack and never touch Resbrotherx systems. Our PCI-DSS scope (SAQ A), payment flow and API integration."
+    body={[
+      { h2: 'Our statement' },
+      { p: `${SITE.legalName} (${SITE.registration.number}) does **not** capture, process, store or transmit cardholder data. Card numbers, expiry dates, CVV/CVC codes and card PINs are never entered on, sent to, or kept on any Resbrotherx website, server, database or log. All card transactions are routed through the hosted checkouts of our payment providers, **Flutterwave** and **Paystack**, both PCI-DSS Level 1 certified service providers.` },
+      { h2: 'How a payment works' },
+      { ol: [
+        'You choose what to pay for on our website or product. Our server creates the payment with the provider\'s API (amount, currency, reference, your email) - no card data.',
+        '**Flutterwave:** you are sent to Flutterwave\'s hosted payment page (Flutterwave Standard) on Flutterwave\'s own domain. **Paystack:** Paystack\'s secure payment form (Paystack Popup / InlineJS) opens, served from Paystack\'s own servers.',
+        'You enter your card, bank or USSD details on that provider page. The provider handles 3-D Secure / OTP checks with your bank.',
+        'The provider returns you to us with a reference only. Our server confirms the result directly with the provider\'s verify API and its signed webhook before anything is delivered.',
+      ] },
+      { h2: 'What we receive - and what we never do' },
+      { table: {
+        head: ['We receive from the provider', 'We never receive or store'],
+        rows: [
+          ['Payment reference and status', 'Full card number (PAN)'],
+          ['Amount, currency, date', 'Card expiry date'],
+          ['Card brand and last 4 digits, issuing bank, payment channel (for receipts and refunds)', 'CVV / CVC security code'],
+          ['Your name and email (to send the receipt)', 'Card PIN, OTP or online-banking password'],
+        ],
+      } },
+      { h2: 'Our PCI-DSS scope' },
+      { p: 'Because all cardholder data functions are fully outsourced to PCI-DSS validated third-party service providers and our pages never handle card data, our merchant scope is that of the **PCI-DSS Self-Assessment Questionnaire A (SAQ A)** for card-not-present merchants. We can complete and sign the SAQ A Attestation of Compliance for our payment partners on request.' },
+      { h2: 'How we protect payments' },
+      { ul: [
+        'All our sites and APIs are served only over HTTPS (TLS 1.2 or newer).',
+        'Provider secret keys are kept only on our servers, in protected configuration - never in web pages or apps.',
+        'Webhooks are accepted only with a valid provider signature, and every payment is re-verified server-side before it is marked paid.',
+        'Access to payment records is limited to authorised staff.',
+        'Refunds go back through the same provider to the original card or account.',
+      ] },
+      { h2: 'Integration documentation' },
+      { p: 'Our integration follows the providers\' hosted-checkout documentation: [Flutterwave developer documentation](https://developer.flutterwave.com/docs) (Flutterwave Standard - hosted payment link) and [Paystack documentation](https://paystack.com/docs/payments/accept-payments/) (Paystack Popup / InlineJS). Payment partners can request our technical integration summary or the signed SAQ A from us.' },
+      { h2: 'Contact' },
+      { p: `Payment or security questions, and reports of a security issue: [${SITE.email}](mailto:${SITE.email}), ${SITE.phone}. ${SITE.legalName}, ${ADDRESS}. See also our [payments and refund policy](/refunds) and [privacy policy](/privacy).` },
     ]}
   />
 )

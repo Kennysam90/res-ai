@@ -5,7 +5,7 @@ import NotFound from './pages/NotFound'
 import { About, Founder, TeamPage, Careers, Press } from './pages/Company'
 import { Products, ProductDetail, Services, ServiceDetail, Labs, LabDetail, Portfolio, ProjectDetail, Technologies } from './pages/Catalog'
 import { Docs, DocDetail, Blog, BlogPost, FaqPage, Newsletter } from './pages/Content'
-import { Privacy, Terms, Cookies, Refunds, Credits, SitemapPage } from './pages/Misc'
+import { Privacy, Terms, Cookies, Refunds, PaymentSecurity, Credits, SitemapPage } from './pages/Misc'
 import { PRODUCTS } from './data/products'
 import { SERVICES } from './data/services'
 import { LABS } from './data/labs'
@@ -45,6 +45,7 @@ export const ROUTES: RouteDef[] = [
   { path: '/terms', element: <Terms /> },
   { path: '/cookies', element: <Cookies /> },
   { path: '/refunds', element: <Refunds /> },
+  { path: '/payment-security', element: <PaymentSecurity /> },
   { path: '/credits', element: <Credits /> },
   { path: '/sitemap', element: <SitemapPage /> },
   { path: '*', element: <NotFound /> },
@@ -82,6 +83,7 @@ export function allPages(): PageEntry[] {
     ['/terms', 0.2],
     ['/cookies', 0.2],
     ['/refunds', 0.3],
+    ['/payment-security', 0.3],
     ['/credits', 0.2],
   ]
   return [
