@@ -435,7 +435,7 @@ function Footer() {
             <div className="footer-contact-info">
               <div className="footer-contact-info-item">
                 <h4>Mail</h4>
-                <p><A href={`mailto:${SITE.email}`}>{SITE.email}</A></p>
+                <p>{SITE.emails.map((e, i) => <span key={e.email}>{i ? <br /> : null}<A href={`mailto:${e.email}`}>{e.email}</A></span>)}</p>
               </div>
               <div className="footer-contact-info-item">
                 <h4>Phone</h4>
@@ -443,7 +443,7 @@ function Footer() {
               </div>
               <div className="footer-contact-info-item">
                 <h4>Address</h4>
-                <p>{ADDRESS}</p>
+                <p>{SITE.legalName} ({SITE.registration.number})<br />{ADDRESS}</p>
               </div>
             </div>
           </div>

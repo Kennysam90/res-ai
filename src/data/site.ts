@@ -30,6 +30,7 @@ export const SITE = {
   registration: {
     body: 'Corporate Affairs Commission (CAC), Nigeria',
     type: 'Registered business name',
+    number: 'BN 10011198',
     date: '2026-11-15',
     dateText: 'November 2026',
     natureOfBusiness: 'Computer programming, consultancy and related activities',
@@ -45,6 +46,13 @@ export const SITE = {
   // resbrotherx.com has no mailbox yet, so company mail goes to the Apsuni
   // inbox, which the same team reads. Change this line when hello@resbrotherx.com exists.
   email: 'support@apsuni.com',
+  // Every address the business answers on (owner, 6 Dec 2026 - shown on the site for the
+  // payment provider's review; the Gmail address is the one on the CAC registration).
+  emails: [
+    { label: 'Support', email: 'support@apsuni.com' },
+    { label: 'Business', email: 'francisdaniel@apsuni.com' },
+    { label: 'Registered email (CAC)', email: 'francisdaniel140@gmail.com' },
+  ],
   // Business phone, the same number given to the payment provider.
   phone: '+234 802 052 7701',
   phoneHref: 'tel:+2348020527701',
@@ -134,6 +142,7 @@ export const NAV = {
     { label: 'Privacy', to: '/privacy' },
     { label: 'Terms', to: '/terms' },
     { label: 'Payments & refunds', to: '/refunds' },
+    { label: 'Payment security (PCI-DSS)', to: '/payment-security' },
     { label: 'Cookies', to: '/cookies' },
     { label: 'Image credits', to: '/credits' },
   ],

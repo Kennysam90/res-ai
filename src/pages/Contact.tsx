@@ -164,9 +164,10 @@ export function ContactSection({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
                 <img src="/assets/imgs/icon1.svg" alt="" width="44" height="44" loading="lazy" />
                 <h3>Contact Info</h3>
                 <p>
-                  <A href={`mailto:${SITE.email}`}>{SITE.email}</A>
-                  <br />
-                  <A href={SITE.phoneHref}>{SITE.phone}</A>
+                  {SITE.emails.map((e) => (
+                    <span key={e.email}>{e.label}: <A href={`mailto:${e.email}`}>{e.email}</A><br /></span>
+                  ))}
+                  Phone: <A href={SITE.phoneHref}>{SITE.phone}</A>
                   <br />
                   Replies in English
                 </p>
@@ -175,7 +176,7 @@ export function ContactSection({ heading = 'h2' }: { heading?: 'h1' | 'h2' }) {
                 <img src="/assets/imgs/map.svg" alt="" width="44" height="44" loading="lazy" />
                 <h3>Where we are</h3>
                 <p>
-                  {SITE.legalName}
+                  {SITE.legalName} ({SITE.registration.number})
                   <br />
                   {SITE.location.street}
                   <br />
